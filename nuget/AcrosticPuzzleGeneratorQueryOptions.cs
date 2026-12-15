@@ -11,7 +11,7 @@ namespace APIVerve.API.AcrosticPuzzleGenerator
     public class AcrosticPuzzleGeneratorQueryOptions
     {
         /// <summary>
-        /// The keyword to spell out, letters A-Z only (3-15 letters recommended, max 100)
+        /// The keyword or phrase to spell out, letters A-Z (3-15 letters recommended, max 100); spaces, hyphens and apostrophes between words are dropped, so love you spells LOVEYOU
         /// </summary>
         [JsonProperty("word")]
         public string Word { get; set; }
