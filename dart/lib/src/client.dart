@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/acrostic?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [word] (required) - The keyword to spell out, letters A-Z only (3-15 letters recommended, max 100) [maxLength: 100]
+/// * [word] (required) - The keyword or phrase to spell out, letters A-Z (3-15 letters recommended, max 100); spaces, hyphens and apostrophes between words are dropped, so love you spells LOVEYOU [maxLength: 100]
 /// * [theme] - Theme: random, positive, nature, adventure, friendship, learning (any other value is rejected)
 /// * [image] - Set to true to generate a downloadable puzzle image
 class AcrosticClient {
